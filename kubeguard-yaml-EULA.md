@@ -3,7 +3,7 @@
 **Effective Date:** January 1, 2027  
 **Vendor:** Corewell Studio (Ravi Barfa, Jodhpur, Rajasthan, India)  
 **Contact:** corewellstudio.apps@gmail.com  
-**Product:** KubeGuard YAML (`com.corewellstudio.kubeguard`, JetBrains Marketplace product code `PKUBEGUARD`)
+**Product:** KubeGuard YAML (`com.corewellstudio.kubeguard`, JetBrains Marketplace product code `PCWKUBEYAML`)
 
 ## 1. License Grant
 Corewell Studio grants you a non-exclusive, non-transferable, revocable license to install and use **KubeGuard YAML** in compatible JetBrains IDEs according to your active tier:
